@@ -1,0 +1,7 @@
+pyspark>=4.0,<5
+pandas<3
+pyarrow
+matplotlib
+pytest
+# only for the optional Kafka mode
+kafka-python

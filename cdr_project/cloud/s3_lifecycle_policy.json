@@ -1,0 +1,14 @@
+{
+  "Rules": [
+    {
+      "ID": "cdr-tiering",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "cdr_partitions/" },
+      "Transitions": [
+        { "Days": 181, "StorageClass": "STANDARD_IA" },
+        { "Days": 366, "StorageClass": "DEEP_ARCHIVE" }
+      ],
+      "Expiration": { "Days": 2556 }
+    }
+  ]
+}
